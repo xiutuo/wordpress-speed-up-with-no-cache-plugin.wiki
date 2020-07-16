@@ -141,7 +141,7 @@ initial the launch script,start with systemd
 
 configure mysql: /etc/my.cnf
 
->cat >/etc/my.conf<<EOF \
+>cat >/etc/my.cnf<<EOF \
 [client] \
 port            = 3306 \
 socket          = /tmp/mysql.sock \
